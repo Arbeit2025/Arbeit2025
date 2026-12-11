@@ -1,6 +1,6 @@
 # 🐦Arbeit🛠️
 
-大学生として学びながら、Python / Flask で小さな Web アプリを作っています。
+大学生として学びながら、Python / Flask で小さな Web・モバイルアプリを作っています。
 *I'm a university student building small web apps with Python and Flask.*
 
 ## About
